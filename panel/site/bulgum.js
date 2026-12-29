@@ -1,7 +1,3 @@
-// yer-tutucu
-// Ana sayfanın ilk bölümü: sizin bulgunuz. Bu dosyanın tamamı, AI asistanınızın yazdığı kodla değişir (panel/istek.md).
-// Dosya bu haliyle dururken ana sayfada bölüm görünmez.
-
 bulgu(async () => {
   const hat = (await yukle("hat_detay")).M2;
   const gunler = (await yukle("sehir")).gunler;
