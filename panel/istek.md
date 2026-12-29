@@ -3,8 +3,12 @@
 ## Bulgum
 
 ① Panelde baktığım sayfanın adresi:
+https://legendary-goggles-7vp7v45vgvx6hxq9v-8000.app.github.dev/kesfet.html#hat-M2
 ② Orada gördüğüm şey:
+M2 hattının 1 Ocak-31 Mart 2024 günlük yolculuk verilerinde 29 Şubat 2024 tarihinde 604.519 yolculuk gerçekleşti. Bu değer üç aylık dönemin en yüksek günlük yolculuk sayısıdır. M2 hattında olağan bir hafta içi günde yaklaşık 545 bin yolculuk yapılırken 29 Şubat'ta bu sayı yaklaşık yüzde 11 daha yüksektir. 7 Mart 2024 tarihinde de statta maç olmamasına rağmen M2 hattında yaklaşık 596 bin yolculuk gerçekleşmiştir. Bu nedenle o haftalardaki genel yoğunluk da dikkate alınmalıdır.
 ③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım):
+29 Şubat 2024 tarihinde Galatasaray ile Fatih Karagümrük, Ziraat Türkiye Kupası çeyrek finalinde RAMS Park'ta karşılaştı. Maç saat 20.45'te başladı. Maç nedeniyle oluşan taraftar hareketliliği, M2 hattındaki yolculuk artışının bir bölümünü açıklıyor olabilir. Ancak 7 Mart'ta da yüksek yolculuk sayısı görülmesi,
+yoğunluğun tamamını maçla açıklamanın doğru olmayacağını gösteriyor.
 
 Adresin sonu neye baktığımı söyler: #hat-M2 M2 hattı, #hat-M2:Taksim M2'nin Taksim istasyonu, #kopru-1 köprüler listesindeki ilk köprü. Adresteki %C5%9F gibi parçalar kodlanmış Türkçe harflerdir.
 
