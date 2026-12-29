@@ -1,8 +1,8 @@
 {
-  "ad": "semateksen",
-  "unvan": "",
-  "linkedin": "",
+  "ad": "Sema Tekşen",
+  "unvan": "Endüstri Mühendisi | AI & Otomasyon",
+  "linkedin": "https://www.linkedin.com/in/sema-teksen",
   "github": "https://github.com/semateksen/istanbul-mobilite-veri-platformu",
-  "hata": "",
-  "karar": ""
+  "hata": "Gece veri işleme sürecinde raporlar hatasız oluşmasına rağmen yolculuk sayılarının kaynak verilerle uyuşmadığını fark ettim. Sorunun yanlış alanın toplanmasından kaynaklandığını belirleyip sorguyu düzelttim ve sonuçları kaynak verilerle karşılaştırarak doğruladım.",
+  "karar": "Veri işleme sürecini tek bir zamanlamaya bağlı bırakmak yerine, görevlerin birbirini tamamlamasına göre kurgulamaya önem verdim. Böylece önceki veri hazırlama adımları tamamlanmadan sonraki raporların çalışmasını ve eksik veriyle sonuç üretilmesini önlemeyi hedefledim."
 }
